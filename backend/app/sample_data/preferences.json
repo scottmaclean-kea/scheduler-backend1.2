@@ -1,0 +1,23 @@
+{
+  "preferences": [
+    {
+      "id": "p1",
+      "name": "Physician One",
+      "requested_shifts": 8,
+      "min_shifts": 6,
+      "max_shifts": 9,
+      "requested_0600": 2,
+      "requested_2400": 1,
+      "availability": {
+        "2026-06-01": {
+          "A": true,
+          "B": true
+        },
+        "2026-06-02": {
+          "A": true,
+          "B": false
+        }
+      }
+    }
+  ]
+}

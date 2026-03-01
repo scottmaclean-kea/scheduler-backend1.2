@@ -1,0 +1,12 @@
+{
+  "w_unfilled_coverage": 10000,
+  "w_outside_minmax": 50000,
+  "w_shift_count_deviation": 200,
+  "w_0600_deviation": 150,
+  "w_2400_deviation": 150,
+  "w_weekend_deviation": 250,
+  "w_consecutive_violation": 400,
+  "w_call_shift_same_day": 50000,
+  "max_consecutive_days": 4,
+  "proportional_weekends": true
+}
